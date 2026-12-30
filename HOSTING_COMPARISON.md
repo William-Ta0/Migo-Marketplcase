@@ -34,7 +34,7 @@
 
 ## 🚀 **Quick Start**
 
-Just follow the instructions in `vercel-environment-variables.txt`:
+See [Deployment environment variables](DEPLOYMENT_ENVIRONMENT.md) for variable names. Add the values in Vercel settings, never in Git:
 
 1. Go to [vercel.com](https://vercel.com)
 2. Connect your GitHub repo
