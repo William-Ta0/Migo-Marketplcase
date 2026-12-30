@@ -50,4 +50,15 @@ backend/logs/
 
 # IDE
 /.idea
-/.vscode 
+/.vscode
+
+# Local secrets and environment backups
+**/.env
+**/.env.*
+**/.env-*
+**/*.env.bak*
+!**/.env.example
+!**/.env.sample
+!**/.env.template
+**/*-environment-variables.txt*
+!frontend/.env.production
